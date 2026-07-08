@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Kittu ❤️</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<section class="hero" id="hero">
+
+    <div id="welcomeScreen">
+
+        <h1>Happy Birthday ❤️</h1>
+
+        <h2>Kittu</h2>
+
+        <p>
+            Someone made something special just for you...
+        </p>
+
+        <button id="startBtn">
+            🎁 Start Surprise
+        </button>
+
+    </div>
+
+    <div id="quizScreen" style="display:none;">
+
+        <h2>🎯 Birthday Quiz</h2>
+
+        <div class="question">
+
+            <h3>1. Your Birth Year is?</h3>
+
+            <button class="answer" data-correct="false">2008</button>
+
+            <button class="answer" data-correct="true">2009</button>
+
+        </div>
+
+        <div class="question">
+
+            <h3>2. What's your Instagram Name?</h3>
+
+            <button class="answer" data-correct="true">Cutie</button>
+
+            <button class="answer" data-correct="false">Sweetie</button>
+
+        </div>
+
+        <div class="question">
+
+            <h3>3. In which GC did we meet first?</h3>
+
+            <button class="answer" data-correct="false">The Aniverse</button>
+
+            <button class="answer" data-correct="true">Anime Addicts</button>
+
+        </div>
+
+        <button id="submitQuiz">
+            Unlock My Surprise ❤️
+        </button>
+
+        </div>
+
+<div id="giftScreen" style="display:none;">
+
+    <h2>🎁</h2>
+
+    <h1>A Special Gift For You</h1>
+
+    <p>
+        Click the gift to open your surprise ❤️
+    </p>
+
+    <div id="giftBox">
+        🎁
+    </div>
+
+</div>
+
+    </div>
+
+<div id="birthdayScreen" style="display:none;">
+
+    <h1>🎂 Happy Birthday ❤️</h1>
+
+    <h2>Kittu 🎉</h2>
+
+   <p id="birthdayMessage"></p>
+
+    <audio id="music" src="assets/music.mp3"></audio>
+
+    <div id="gallery" style="display:none;">
+
+    <img src="assets/photo1.jpeg" class="slide active">
+    <img src="assets/photo2.jpeg" class="slide">
+    <img src="assets/photo3.jpeg" class="slide">
+    <img src="assets/photo4.jpeg" class="slide">
+    <img src="assets/photo5.jpeg" class="slide">
+    <img src="assets/photo6.jpeg" class="slide">
+    <img src="assets/photo7.jpeg" class="slide">
+    <img src="assets/photo8.jpeg" class="slide">
+    <img src="assets/photo9.jpeg" class="slide">
+    <img src="assets/photo10.jpeg" class="slide">
+    <img src="assets/photo11.jpeg" class="slide">
+
+</div>
+<div id="finalScreen" style="display:none;">
+
+    <h1>❤️ Thank You ❤️</h1>
+
+    <h2>Kittu</h2>
+
+    <p>
+
+        Thank you for being such an amazing friend.
+
+        <br><br>
+
+        I hope your birthday is filled with happiness,
+
+        laughter, love and unforgettable memories.
+
+        <br><br>
+
+        Stay the wonderful person you are.
+
+        <br><br>
+
+        🎂 Happy Birthday Once Again 🎂
+
+    </p>
+
+</div>
+
+<p style="margin-top:30px; font-size:18px; opacity:0.8;">
+Made with ❤️ especially for Kittu
+<br>
+— From Siddhant 🌸
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
